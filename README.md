@@ -878,6 +878,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [blsd](https://github.com/stolinski/blsd) - Directory listing with colors and icons, a replacement for lsd.
 - [bfff](https://github.com/ManzoliW/bfff) - Typo-resistant file finder and text search with an MCP server, ported from the fff search core.
 - [onegig](https://github.com/eladser/onegig) - Opens JSON files of 1 GB and more in a browser tab, with a size map, tables and full-file search. ([Site](https://onegig.eladser.dev))
+- [bdl](https://github.com/drkhairisafwan-stack/bdl) - Downloads direct media files and open HLS streams in parallel and leaves other sites to yt-dlp, pre-alpha.
 
 ### Git and code review
 
